@@ -1,7 +1,7 @@
 <img width="1888" height="911" alt="Screenshot 2026-05-22 151512" src="https://github.com/user-attachments/assets/e22f2649-b9f3-4d58-a462-82a40b87bc8f" /><div align="center">
 
 # 🛒 ShopEase
-### A Modern Django E-Commerce Website
+### A Modern Django E-Commerce Website.
 
 <img src="https://img.shields.io/badge/Django-Framework-green?style=for-the-badge&logo=django">
 <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python">
