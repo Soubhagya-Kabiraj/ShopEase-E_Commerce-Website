@@ -23,7 +23,7 @@ A fully responsive E-Commerce web application built using Django with essential 
 
 ShopEase is a complete Django-based e-commerce application designed with a clean UI and user-friendly shopping experience. Users can browse products, search items, manage carts, save wishlists, place orders, and track purchases easily.
 
-The project follows Django’s MVT architecture and focuses on scalability, maintainability, and clean coding practices.
+The project follows Django’s MVT architecture and focuses on scalability, maintainability, and clean coding practices..
 
 ---
 
